@@ -1,7 +1,7 @@
 import io
-from search import display_result
+from src.search import display_result
 import sys
-from wiki import BASIC, ADVANCED, ADVANCED_TO_QUESTION 
+from src.wiki import BASIC, ADVANCED, ADVANCED_TO_QUESTION 
 
 def print_basic():
     """
