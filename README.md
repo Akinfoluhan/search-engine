@@ -220,6 +220,23 @@ Result:
 No articles found
 ```
 
+---
+
+## Features
+
+- Offline search over wiki-style article metadata (title, author, timestamp, length, keywords)
+- Preprocessing step that converts metadata into dictionaries for faster lookups
+- Basic keyword search (case-sensitive keyword matching against an article’s related keywords)
+- Optional advanced search modes:
+  - Article length filter
+  - Group results by author
+  - Filter results to a single author
+  - Filter out results containing an excluded keyword
+  - Filter results by publication year
+- Includes automated tests for core search and filtering functions
+
+---
+
 ## Project Structure
 
 ```text
@@ -232,3 +249,25 @@ tests/
 ├── search_tests.py
 ├── search_tests_helper.py
 ```
+
+---
+
+## Tech Stack
+
+- Language: Python
+- Concepts:
+  - Dictionaries + list processing (metadata preprocessing)
+  - Filtering and grouping (author, year, keyword exclusion)
+  - Functional decomposition (basic search + advanced search helpers)
+  - Working with Unix timestamps (year-based filtering)
+  - Automated testing (unittest + input mocking)
+
+---
+
+## Future Improvements
+
+- Case-insensitive search option (toggle)
+- Support for multi-keyword queries (AND/OR)
+- Rank results (e.g., recency, keyword frequency, article length)
+- Better formatted output for results (prettier display for grouped dictionaries)
+- Add multiple advanced filters in one run (instead of choosing only one)
