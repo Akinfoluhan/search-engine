@@ -110,7 +110,10 @@ Example:
 - Advanced search option: None
 
 Result:
+
+```text
 ['Spain national beach soccer team', 'Will Johnson (soccer)', 'Steven Cohen (soccer)']
+```
 
 ---
 
@@ -124,7 +127,10 @@ Example:
 - Maximum article length: 3000
 
 Result:
+
+```text
 ['Spain national beach soccer team', 'Steven Cohen (soccer)']
+```
 
 ---
 
@@ -137,12 +143,15 @@ Example:
 - Search keyword: dog
 
 Result:
+
+```text
 {
 'Pegship': ['Black dog (ghost)'],
 'Mack Johnson': ['Mexican dog-faced bat'],
 'Mr Jake': ['Dalmatian (dog)', 'Sun dog'],
 'Jack Johnson': ['Guide dog']
 }
+```
 
 ---
 
@@ -156,7 +165,10 @@ Example:
 - Author: Mr Jake
 
 Result:
+
+```text
 ['Dalmatian (dog)', 'Sun dog']
+```
 
 ---
 
@@ -170,7 +182,10 @@ Example:
 - Excluded keyword: beach
 
 Result:
+
+```text
 ['Will Johnson (soccer)', 'Steven Cohen (soccer)']
+```
 
 ---
 
@@ -184,7 +199,10 @@ Example:
 - Year: 2008
 
 Result:
+
+```text
 ['Will Johnson (soccer)']
+```
 
 ---
 
@@ -197,7 +215,10 @@ Example:
 - Search keyword: sunshine
 
 Result:
+
+```text
 No articles found
+```
 
 ## Project Structure
 
